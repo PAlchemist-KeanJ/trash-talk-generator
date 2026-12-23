@@ -27,7 +27,6 @@ const INSTAGRAM_URL = "https://www.instagram.com/trashtalk.live/";
 // images) so the customer still sees what's available and the prices.
 const FALLBACK_PRODUCTS = [
   { name: "White T-Shirt Free Size", priceLabel: "US$25" },
-  { name: "Grey T-Shirt Free Size", priceLabel: "US$25" },
   { name: "Phone Case", priceLabel: "US$22" },
   { name: "Tote Bag", priceLabel: "US$20" },
   { name: "Canvas Wall Art", priceLabel: "from US$20" },
